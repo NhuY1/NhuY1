@@ -1,16 +1,30 @@
-## Hi there 👋
+# Xin chào, mình là Đỗ Ngọc Như Ý
 
-<!--
-**NhuY1/NhuY1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình là sinh viên năm nhất ngành Công nghệ thông tin. Mình yêu thích việc xây dựng các sản phẩm phần mềm và đang từng bước hoàn thiện nền tảng lập trình để trở thành một Software Developer.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Mục tiêu nghề nghiệp
+- 1–2 năm tới: Nắm vững tư duy thuật toán, lập trình hướng đối tượng (OOP), cơ sở dữ liệu và tự tay hoàn thiện các dự án Web/Backend cá nhân.
+- Dài hạn: Trở thành Lập trình viên Phát triển phần mềm (Backend/Fullstack Developer) chuyên nghiệp, có khả năng thiết kế và xây dựng các hệ thống ổn định, dễ mở rộng.
+
+---
+
+## 💻 Kỹ năng & Công cụ đang học
+- Ngôn ngữ lập trình: C/C++, đang chuẩn bị học Java & JavaScript
+- Nền tảng Web: HTML, CSS (đang tự học)
+- Công cụ & Quản lý mã nguồn:Git, GitHub, VS Code
+- Ngoại ngữ: Đang rèn luyện Tiếng Anh đọc hiểu tài liệu kỹ thuật
+
+---
+
+## 🌱 Hiện tại mình đang...
+- Thực hành các bài tập Kỹ thuật lập trình và Cấu trúc dữ liệu – Giải thuật.
+- Lưu trữ bài tập lớn và các dự án nhỏ trên GitHub để theo dõi tiến độ học tập.
+- Tìm hiểu cách ứng dụng AI hỗ trợ học lập trình và gỡ lỗi hiệu quả.
+
+---
+
+## 📫 Liên hệ với mình
+- Email: [dongocnhuy24@gmail.com]
+- GitHub: https://github.com/[NhuY1-cua-ban]
